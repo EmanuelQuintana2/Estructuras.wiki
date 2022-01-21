@@ -13,3 +13,5 @@ como el viento que no siempre actúa sobre los objetos.
 Las estructuras pueden ser naturales (creadas por la naturaleza como el esqueleto, las
 cuevas, los barrancos, etc.) o artificiales (creadas por el hombre como las viviendas, los
 vehículos, las carreteras, los aviones, etc.).
+
+
