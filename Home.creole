@@ -1,4 +1,6 @@
-Estructuras****:
+Estructuras:
+
+DEFINICION
 
 Una estructura es un conjunto de elemento unidos entre sí capaces de soportar los
 fuerzas que actúan sobre ella, con el objeto de conservar su forma.
