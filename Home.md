@@ -1,6 +1,6 @@
-Estructuras:
+# Estructuras:
 
-DEFINICION
+### DEFINICION
 
 Una estructura es un conjunto de elemento unidos entre sí capaces de soportar los
 fuerzas que actúan sobre ella, con el objeto de conservar su forma.
@@ -8,7 +8,7 @@ Las fuerzas que actúan sobre una estructura se denominan cargas y pueden ser de
 tipos: Fijas como el peso propio de un puente, que siempre actúa sobre los cuerpos; o variables,
 como el viento que no siempre actúa sobre los objetos.
 
-Tipos de estructuras****:
+### Tipos de estructuras:
 
 Las estructuras pueden ser naturales (creadas por la naturaleza como el esqueleto, las
 cuevas, los barrancos, etc.) o artificiales (creadas por el hombre como las viviendas, los
