@@ -9,3 +9,5 @@
 **Una célula:** Unidad anatómica fundamental de todos los organismos vivos, generalmente microscópica, formada por citoplasma, uno o más núcleos y una membrana que la rodea.
 
 **Una telaraña:** Tejido de red que forma la araña con un hilo muy fino que produce ella misma, para desplazarse o capturar presas que quedan atrapadas en él.
+
+![](https://ichef.bbci.co.uk/news/526/amz/worldservice/live/assets/images/2010/02/06/100206143941_sp_tela_other_526.jpg)
